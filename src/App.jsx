@@ -168,8 +168,8 @@ const CONTACT_LINKS = [
   },
   {
     label: 'LinkedIn',
-    value: 'linkedin.com/in/jean-nicolas-seck',
-    href: 'https://www.linkedin.com',
+    value: 'linkedin.com/in/jean-nicolas-seck-7b6b6a288',
+    href: 'https://www.linkedin.com/in/jean-nicolas-seck-7b6b6a288',
     icon: LinkedInIcon,
     external: true,
   },
@@ -1001,7 +1001,7 @@ export default function App() {
                       <p className="mt-5 font-mono text-[11px] uppercase tracking-wider text-graphite/60">
                         {link.label}
                       </p>
-                      <p className="mt-1 inline-block font-sans text-[13px] xl:text-sm font-semibold text-primary animated-underline">
+                      <p className="mt-1 inline-block max-w-full break-words font-sans text-[13px] xl:text-sm font-semibold text-primary animated-underline">
                         {link.value}
                       </p>
                     </a>
